@@ -5,6 +5,7 @@
 - 25.10.2026: Organizasyon yapısı güncellendi, görev tanımları [Organizasyon Görevleri](OrganizasyonGorevleri.md) belgesine ayrıldı.
 - 25.11.2026: YK tablosu sadeleştirildi, ekip tablosu toplamları düzeltildi.
 - 08.12.2026: Yönetim kurulu değişikliği: Muhasip (Sayman) Sefa DURAN, Denetleme Kurulu yenilendi.
+- 11.12.2026: Ekip tablosuna yeni üyeler eklendi (İK, Dış İlişkiler, Sosyal Medya, Projeler).
 
 <br>
 
@@ -86,7 +87,11 @@ ASÜ-YMT, **7 Komite** esasına dayalı bir yönetim modeliyle faaliyet gösteri
 | 13  | Yiğithan DEMİRER     |         |       |     |       | x   |     |      |     |       |
 | 14  | Ayşenaz CÜCÜK        |         |       |     |       | x   |     |      |     |       |
 | 15  | Yusuf Yasin ÇELİK    |         |       |     |       | x   |     |      |     |       |
+| 16  | Yiğit Talha AYDINLIK |         |       | x   |       |     |     |      |     |       |
+| 17  | Mehmet Berkay AKIL   |         |       |     | x     |     |     |      |     |       |
+| 18  | Hümeyra ELVEREN      |         |       |     |       |     | x   |      |     |       |
+| 19  | Batuhan KAYIŞ        |         |       |     |       |     |     | x    |     |       |
 |     |                      |         |       |     |       |     |     |      |     |       |
 |     | AD SOYAD             | Kıdemli | İdari | İK  | Dış İ | Etk | Sos | Proj | Web | Pasif |
-| 15  | **TOPLAM:**          | 8       | 1     | 1   | 1     | 4   | 1   | 0    | 1   | 5     |
+| 19  | **TOPLAM:**          | 8       | 1     | 2   | 2     | 4   | 2   | 1    | 1   | 5     |
 
