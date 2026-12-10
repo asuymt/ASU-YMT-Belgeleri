@@ -4,6 +4,7 @@
 - 15.03.2026: Organizasyon yapısı güncellendi
 - 25.10.2026: Organizasyon yapısı güncellendi, görev tanımları [Organizasyon Görevleri](OrganizasyonGorevleri.md) belgesine ayrıldı.
 - 25.11.2026: YK tablosu sadeleştirildi, ekip tablosu toplamları düzeltildi.
+- 08.12.2026: Yönetim kurulu değişikliği: Muhasip (Sayman) Sefa DURAN, Denetleme Kurulu yenilendi.
 
 <br>
 
@@ -43,7 +44,7 @@ ASÜ-YMT, **7 Komite** esasına dayalı bir yönetim modeliyle faaliyet gösteri
 | 1   | Topluluk Başkanı  | Mehmet Akif AKKOÇ    | ∞                             |
 | 2   | Başkan Yardımcısı | Elif YAĞIZ           | Dış İlişkiler Koordinatörü    |
 | 3   | Genel Sekreter    | Süveyda Şeyma MERCAN | İdari İşler Koordinatörü      |
-| 4   | Muhasip (Sayman)  |                      | Etkinlikler Koordinatörü      |
+| 4   | Muhasip (Sayman)  | Sefa DURAN           | Etkinlikler Koordinatörü      |
 | 5   | Kurul Üyesi       | Yaren BEŞER          | İnsan Kaynakları Koordinatörü |
 | 6   | Kurul Üyesi       | Berfin ATAR          | Sosyal Medya Koordinatörü     |
 | 7   | Kurul Üyesi       | Mert ŞAHİNOĞLU       | Web Sitesi Koordinatörü       |
@@ -57,8 +58,8 @@ ASÜ-YMT, **7 Komite** esasına dayalı bir yönetim modeliyle faaliyet gösteri
 | Denetleme Kurulu | Görev Tanımı             |
 | ---------------- | ------------------------ |
 | Ömür Faruk DURU  | Denetleme Kurulu Başkanı |
-| Emir FETOLMAZ    | Denetleme Kurulu Üyesi   |
-| Burak ARIKAN     | Denetleme Kurulu Üyesi   |
+| Recep BEYDÜZ     | Denetleme Kurulu Üyesi   |
+| Mert ÇELİK       | Denetleme Kurulu Üyesi   |
 
 <br><br>
 
@@ -74,17 +75,18 @@ ASÜ-YMT, **7 Komite** esasına dayalı bir yönetim modeliyle faaliyet gösteri
 | 4   | Yaren Beşer          |         |       | x   |       |     |     |      |     |       |
 | 5   | Berfin Atar          |         |       |     |       |     | x   |      |     |       |
 | 6   | Mert ŞAHİNOĞLU       |         |       |     |       |     |     |      | x   |       |
+| 7   | Sefa DURAN           |         |       |     |       | x   |     |      |     |       |
 | -   | -                    | -       | -     | -   | -     | -   | -   | -    | -   |       |
-| 7   | Recep Beydüz         | x       |       |     |       |     |     |      |     | x     |
-| 8   | Mert Çelik           | x       |       |     |       |     |     |      |     | x     |
-| 9   | Ömür Faruk DURU      | x       |       |     |       |     |     |      |     | x     |
-| 10  | Hakan ULUÇAR         | x       |       |     |       |     |     |      |     | x     |
+| 8   | Recep Beydüz         | x       |       |     |       |     |     |      |     | x     |
+| 9   | Mert Çelik           | x       |       |     |       |     |     |      |     | x     |
+| 10  | Ömür Faruk DURU      | x       |       |     |       |     |     |      |     | x     |
+| 11  | Hakan ULUÇAR         | x       |       |     |       |     |     |      |     | x     |
 | -   | -                    | -       | -     | -   | -     | -   | -   | -    | -   |       |
-| 11  | Ali Arda AYDIN       | x       |       |     |       |     |     |      |     | x     |
-| 12  | Yiğithan DEMİRER     |         |       |     |       | x   |     |      |     |       |
-| 13  | Ayşenaz CÜCÜK        |         |       |     |       | x   |     |      |     |       |
-| 14  | Yusuf Yasin ÇELİK    |         |       |     |       | x   |     |      |     |       |
+| 12  | Ali Arda AYDIN       | x       |       |     |       |     |     |      |     | x     |
+| 13  | Yiğithan DEMİRER     |         |       |     |       | x   |     |      |     |       |
+| 14  | Ayşenaz CÜCÜK        |         |       |     |       | x   |     |      |     |       |
+| 15  | Yusuf Yasin ÇELİK    |         |       |     |       | x   |     |      |     |       |
 |     |                      |         |       |     |       |     |     |      |     |       |
 |     | AD SOYAD             | Kıdemli | İdari | İK  | Dış İ | Etk | Sos | Proj | Web | Pasif |
-| 14  | **TOPLAM:**          | 8       | 1     | 1   | 1     | 3   | 1   | 0    | 1   | 5     |
+| 15  | **TOPLAM:**          | 8       | 1     | 1   | 1     | 4   | 1   | 0    | 1   | 5     |
 
